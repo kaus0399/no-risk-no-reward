@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.DS_Store
+.venv/
+# match data, derived tables and model weights are never committed
+data/
+derived/
+*.parquet
+*.csv
+*.npz
+*.npy
+*.pkl
+*.pt

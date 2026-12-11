@@ -1,0 +1,20 @@
+[project]
+name = "lowblock"
+version = "1.0.0"
+description = "Valuing attacking options against a set low block in soccer, from tracking and event data"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pandas", "pyarrow", "scipy", "scikit-learn", "torch"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
